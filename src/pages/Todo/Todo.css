@@ -1,0 +1,81 @@
+.todo-page{
+    min-height:100vh;
+    background:#f8f9ff;
+    padding:30px;
+}
+
+.quote-banner{
+    background:#9FA1FF;
+    color:white;
+
+    padding:20px;
+    border-radius:15px;
+
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.todo-page h1{
+    margin-bottom:20px;
+}
+
+.add-task{
+    display:flex;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.add-task input{
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.add-task button{
+    background:#9FA1FF;
+    color:white;
+
+    border:none;
+    padding:12px 20px;
+
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.task-card{
+    background:white;
+
+    padding:15px;
+    border-radius:15px;
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    margin-bottom:15px;
+
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+.task-info{
+    flex:1;
+}
+
+.completed h3{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.back-btn{
+    background:#9FA1FF;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    margin-bottom:20px;
+}
+
+.back-btn:hover{
+    background:#8a8cff;
+}

@@ -1,0 +1,93 @@
+.journal-page{
+    min-height:100vh;
+    background:#f8f9ff;
+    padding:30px;
+}
+
+.journal-banner{
+    background:#B5BAFF;
+    color:white;
+
+    padding:20px;
+    border-radius:15px;
+
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.journal-form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+    margin-bottom:30px;
+}
+
+.journal-form input,
+.journal-form textarea{
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.journal-form textarea{
+    min-height:150px;
+    resize:none;
+}
+
+.journal-form button{
+    width:200px;
+
+    background:#9FA1FF;
+    color:white;
+
+    border:none;
+    padding:12px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+.entry-card{
+    background:white;
+
+    padding:20px;
+    border-radius:15px;
+
+    margin-bottom:20px;
+
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+.entry-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.entry-date{
+    color:gray;
+    font-size:14px;
+    margin:10px 0;
+}
+
+.entry-card p {
+    overflow-wrap: break-word;
+    word-break: break-word;
+    white-space: pre-wrap;
+}
+
+.back-btn{
+    background:#9FA1FF;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    margin-bottom:20px;
+}
+
+.back-btn:hover{
+    background:#8a8cff;
+}

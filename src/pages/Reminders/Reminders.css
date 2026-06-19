@@ -1,0 +1,78 @@
+.reminder-page{
+    min-height:100vh;
+    background:#f8f9ff;
+    padding:40px;
+}
+
+.reminder-title{
+    text-align:center;
+    font-size:2rem;
+    margin-bottom:25px;
+    color:#4a4a4a;
+}
+
+.reminder-form{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    margin-bottom:25px;
+
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.reminder-form input{
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.reminder-form button{
+    background:#9FA1FF;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.reminder-form button:hover{
+    background:#8b8eff;
+}
+
+.reminder-card{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:15px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.delete-btn{
+    background:none;
+    border:none;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.back-btn{
+    background:#9FA1FF;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    margin-bottom:20px;
+}
+
+.back-btn:hover{
+    background:#8a8cff;
+}
